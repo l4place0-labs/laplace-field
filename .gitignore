@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.sites-runtime/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.env*
+!.env.example
+*.log
+.vercel/
+
+/tests/browser/results/
+
+.openai/
